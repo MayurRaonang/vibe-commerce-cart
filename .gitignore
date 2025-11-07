@@ -1,0 +1,6 @@
+# Node modules
+Client/node_modules/
+Server/node_modules/
+
+# Environment variables
+Server/.env
